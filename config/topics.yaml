@@ -1,0 +1,63 @@
+project:
+  name: "Personal Literature Radar"
+  timezone: "America/Chicago"
+
+search:
+  lookback_days: 2
+
+topics:
+
+  - name: "Visual Imagery"
+    keywords:
+      - "visual imagery"
+      - "mental imagery"
+      - "visual imagination"
+
+  - name: "Visual Cortex"
+    keywords:
+      - "V1"
+      - "primary visual cortex"
+      - "visual cortex"
+      - "foveal cortex"
+
+  - name: "Laminar fMRI"
+    keywords:
+      - "laminar fMRI"
+      - "layer fMRI"
+      - "cortical layers"
+      - "7T fMRI"
+
+  - name: "NeuroAI"
+    keywords:
+      - "NeuroAI"
+      - "AI neuroscience"
+      - "artificial intelligence neuroscience"
+
+authors:
+
+  - name: "Example Author"
+    enabled: true
+
+sources:
+
+  openalex:
+    enabled: true
+
+  pubmed:
+    enabled: true
+
+  arxiv:
+    enabled: true
+
+  crossref:
+    enabled: true
+
+  google_scholar:
+    enabled: false
+
+ranking:
+  minimum_relevance_score: 60
+  high_priority_score: 85
+
+output:
+  directory: "./output/daily"

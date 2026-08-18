@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/*.db
+data/*.db-journal
+output/daily/*.md
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
